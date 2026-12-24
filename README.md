@@ -52,7 +52,7 @@ Electrical Engineering Undergraduate · Embedded Systems · Linux Tinkerer
 
 ### `0x32bit@workstation:~$ ./telemetry.sh`
 
-<div align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=USERNAME_KAMU&hide_border=true&background=0D1117&stroke=30363D&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3" alt="GitHub Streak" /> </div>
+<div align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=0x32Bit&hide_border=true&background=0D1117&stroke=30363D&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3" alt="GitHub Streak" /> </div>
 
 <br/>
 
