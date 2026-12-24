@@ -8,7 +8,7 @@
  \___//_/\_\____/|____| |_.__/|_|\__|
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2800&pause=900&color=3FB950&center=true&vCenter=true&width=540&lines=root%400x32bit%3A\~%24+status+--online;building+from+silicon+to+syscall;no+bloat.+just+logic." alt="Terminal Typing" />
+<a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2200&pause=800&color=58A6FF&background=0D111700&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=65&lines=%3E+booting+0x32bit_kernel+v6.x...;%5B+OK+%5D+embedded+%7C+linux+%7C+iot+%7C+reverse+engineering" alt="Typing SVG" /> </a>
 
 </div>
 
