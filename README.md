@@ -36,7 +36,6 @@ Electrical Engineering Undergraduate · Embedded Systems · Linux Tinkerer
 | `circuit-labs/` | Analog & digital simulation, switching behavior, and discrete logic prototyping |
 | `spatial-ml-vps/` | Supervised ML pipeline deployed on VPS for real-world environmental data |
 | `re-sandbox/` | Disassembly, memory inspection, and binary puzzles inside isolated Linux environments |
-| `os-stripping/` | Minimizing idle power draw, BIOS tweaks, and keeping boot paths clean |
 
 ---
 
